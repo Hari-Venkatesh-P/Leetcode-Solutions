@@ -1,0 +1,18 @@
+package neetcode.arrayshashing;
+
+import java.util.Arrays;
+
+public class Anagram {
+
+    public static boolean isAnagram(String s, String t) {
+        char[] c1 = s.toCharArray();
+        Arrays.sort(c1); 
+        char[] c2 = t.toCharArray();
+        Arrays.sort(c2); 
+        return String.valueOf(c1).equals(String.valueOf(c2));
+    }
+
+    public static void main(String[] args) {
+        System.out.println(isAnagram("rat", "car"));
+    }
+}
